@@ -1,0 +1,40 @@
+*{
+    font-style: oblique;
+    text-align: center;
+}
+.p1{
+    background-color: pink;
+    color: white;
+    font-style: italic;
+}
+.p2{
+    background-color: plum;
+    color: slategray;
+    border-color: coral;
+}
+h1,h3,h6{
+    background-color: orange;
+    color: lavenderblush;
+    font-style: italic;
+}
+h2,h4,h5{
+    background-color: skyblue ;
+    color: navy;
+    font-style:normal;
+}
+button{
+    background-color: violet;
+    color: wheat;
+}
+.btn1{
+    background-color:AntiqueWhite;
+    color: DarkRed;
+}
+.btn2{
+    background-color: AliceBlue;
+    color: DarkSlateGray;
+}
+.btn1:hover{
+    background-color: mistyrose;
+    color: yellowgreen;
+}
